@@ -4,4 +4,22 @@ order: 7
 part: Assignments
 ---
 
-<iframe src="https://uploads.knightlab.com/storymapjs/0370fdf09a3e38e98f9529fbe61a5de7/test1/index.html" frameborder="0" width="100%" height="700"></iframe>
+<link rel="stylesheet" href="{{ '/assets/lib/storymapjs/css/storymap.css' | relative_url }}">​
+
+ ​
+
+<div id="storymap-ta1" style="width: 100%; height: 700px;"></div>​
+
+ ​
+
+<script src="{{ '/assets/lib/storymapjs/js/storymap-min.js' | relative_url }}"></script>​
+
+<script>​
+
+  var storymap = new KLStoryMap.StoryMap('storymap-ta1',​
+
+    '{{ "/assets/published.json" | relative_url }}', {});​
+
+  window.addEventListener('resize', function () { storymap.updateDisplay(); });​
+
+</script>​
