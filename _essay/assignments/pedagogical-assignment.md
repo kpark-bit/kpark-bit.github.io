@@ -16,6 +16,7 @@ Why, then, did we organize our exercise around the functions of the tool? In ret
 
 
 DH Intro Kepler.gl presentation 
+
 BEFORE PRESENTATION: send openrefine download guide and dataset 
 1. Intro to Kepler/open source mapping (video, explanation etc.) 10 minutes 
 2. Ken Shows his example of Korean Libraries 10-15 minutes 
