@@ -11,6 +11,7 @@ The feedback from Professor Blackmore and Dr. Walsh helped me reflect on the ses
 Why, then, did we organize our exercise around the functions of the tool? In retrospect, I can see why research questions took a back seat. Autumn, Michael, and I come from different disciplines, and bringing our respective research projects into the session would have required us first to explain our fields to one another. In planning the session, I think we chose to set aside those more complicated discussions and focus on covering the tool’s functions efficiently, something we could all readily understand. In trying to facilitate collaboration, we ended up sidelining the more fundamental question of how to use the tool in research. Next time, I would like to treat our disciplinary differences not as an obstacle to overcome or work around but as a resource to draw on. Had each of us brought a research question to the session and shown how the same tool could be used differently across disciplines, those very differences would have become central to the session.
 
 
+
 **Lesson plan**
 
 **DH Intro Kepler.gl Presentation**
