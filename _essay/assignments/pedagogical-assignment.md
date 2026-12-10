@@ -37,8 +37,7 @@ a. Autumn - teaches OpenRefine together with lat long pulling
 b. Michael - Plug the Geosource spreadsheet to Open Refine, play around with functionalities 
 
 4. Michael - shows examples of how this is used with National Park data from Responsible Datasets, demonstrating general functionalities. Add UFO data to show how multiple location datasets can overlap. Demo the animated timelapse feature. Discuss other potential data from various websites, such as Charlottesville city data, Responsible Datasets, datasets from literature projects (places of poetry, Exploring Datasets, etc.). 10-15 minutes. 
-
-[if you have good address data and dont want to use OpenRefine can use something like https://www.geoapify.com/tools/geocoding-online/ 
+if you have good address data and dont want to use OpenRefine can use something like https://www.geoapify.com/tools/geocoding-online/ 
 
 5. Talk about downfalls/concerns 3-5 minutes 
 
