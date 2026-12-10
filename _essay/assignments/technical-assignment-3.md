@@ -10,5 +10,6 @@ I created a public Zotero group library focusing on Korean environmental history
 My criteria for future additions are related with what I hope this collection can achieve. Graduate students working on Korean environmental history are few and geographically scattered. To my knowledge, only one other student began a PhD in this field in the US the same year I did, and that student is in California. I therefore hope to use this library as a shared resource for a reading group that brings graduate students in Korea and the US together over Zoom and Zotero. For now, the reading list contains only historical works. Yet environmental history is greatly interdisciplinary, and as membership grows, the library could expand to include works in adjacent fields such as sociology and geography.
 
 
+
 Korean Environmental History 한국생태환경사: 
 https://www.zotero.org/groups/6761983/korean_environmental_history_ 
