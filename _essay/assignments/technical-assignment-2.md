@@ -9,9 +9,9 @@ Using the Prusa SL1S resin printer, I printed a model of northern Greater Seoul,
 
 If mapping, as Gómez points out, involves asking what it leaves out, critical making needs to go beyond the accurate reproduction of terrain to inscribe upon it relations that have remained invisible. What I need to inscribe on my model of the central Korean Peninsula, then, is the history of how humans have transformed this land. In North Korea, deforestation has destroyed wildlife habitats, while in South Korea, Greater Seoul has expanded toward the Demilitarized Zone (DMZ). In the area between, ecological disruption has raised concerns about zoonotic diseases. If I could visualize these changes on the terrain, viewers would be able to experience firsthand how nature transformed by humans has affected everyday life. Through this exercise, I now started to consider how I might move beyond inertial representation and give material form to the relations and processes buried beneath that representation.
 
-**Reference**
-Jessica Gómez. “GIS Mapping Taught Through the Theory of Accompaniment”. Published December 08, 2025. https://scholarslab.lib.virginia.edu/blog/gis-mapping-taught-through-the-theory-of-accompaniment/. Accessed on November 12, 2026.
 
 {% include essay/feature/image-gallery.html objectid="coll006" %} 
 
 
+**Reference**
+Jessica Gómez. “GIS Mapping Taught Through the Theory of Accompaniment”. Published December 08, 2025. https://scholarslab.lib.virginia.edu/blog/gis-mapping-taught-through-the-theory-of-accompaniment/. Accessed on November 12, 2026.
