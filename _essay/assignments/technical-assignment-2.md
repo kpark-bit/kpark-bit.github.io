@@ -14,4 +14,5 @@ If mapping, as Gómez points out, involves asking what it leaves out, critical m
 
 
 **Reference**
+
 Jessica Gómez. “GIS Mapping Taught Through the Theory of Accompaniment”. Published December 08, 2025. https://scholarslab.lib.virginia.edu/blog/gis-mapping-taught-through-the-theory-of-accompaniment/. Accessed on November 12, 2026.
